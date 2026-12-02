@@ -1,6 +1,6 @@
 {
   /*-----------------------JAR包接口&壁纸接口(可替换)-----------------------*/
-  "spider": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/JAR/MS.jar;md5;98736d1596db04ff58b0a2905116c8ae",
+    "spider": "./JAR/MS.jar;md5;EED4403D90B3C439C0861F838DB63037",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -35,19 +35,34 @@
     "ext": "https://www.pjb777.top/ky4kbgq7b273.json"
 },
 {
-    "key": "搜剧AI",
+    "key": "csp_ixcyy",
+    "name": "💢┃影視┃星晨",
+    "type": 3,
+    "api": "csp_Ixcyy",
+    "ext": "https://www.ixcyy.tv"
+},
+{
+    "key": "csp_蛋蛋鸭",
+    "name": "🦆┃影視┃看鸭",
+    "type": 3,
+    "api": "csp_Kanya",
+    "quick": 1,
+    "ext": "https://www.kankanya.pro"
+},
+{
+    "key": "csp_搜剧AI",
     "name": "🎈┃影視┃搜剧",
     "type": 3,
     "api": "csp_SouJu",
     "indexs": 0
 },
 {
-    "key": "秋蝉",
+    "key": "csp_秋蝉",
     "name": "🛸┃影視┃秋蝉",
     "type": 3,
     "api": "csp_Bdjmcc",
     "indexs": 0
-},
+},  
 {
     "key": "csp_农民",
     "name": "🌾┃影視┃农民",
@@ -105,17 +120,18 @@
     "indexs": 0
 },
 {
+    "key": "csp_1905",
+    "name": "🎞┃影視┃老片",
+    "type": 3,
+    "api": "csp_Web1905",
+    "indexs": 0
+},
+{
     "key": "csp_哔哩视频",
     "name": "🧶┃哔哩┃视频",
     "type": 3,
     "api": "csp_BiliYS",
     "ext": {"cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"}
-},
-{
-    "key": "csp_大马猴",
-    "name": "🦓┃影視┃马猴",
-    "type" : 3 , 
-    "api" : "https://testingcf.jsdelivr.net/gh/LIUJEI/TS@main/TS/mahou.js"
 },
 {
     "key": "csp_蓝鸟",
@@ -322,20 +338,6 @@
     "ext": "https://m.ting15.com"
 },
 {
-    "key": "博看听书",
-    "name": "📢┃博看┃听书",
-    "type": 3,
-    "api": "csp_TingBokan",
-    "indexs" : 0
-},
-{
-    "key": "听友听书",
-    "name": "📢┃听友┃听书",
-    "type": 3,
-    "api": "csp_TingTingyou",
-    "indexs" : 0
-},
-{
     "key": "AppLY",
     "name": "📢┃戏曲┃多多",
     "type": 3,
@@ -350,49 +352,11 @@
     "indexs" : 0
 },
 {
-    "key": "球通体育",
-    "name": "⚽┃球通┃体育",
-    "type": 3,
-    "api": "csp_SportQiutong",
-    "indexs" : 0
-},
-{
     "key": "咖啡",
     "name": "⚽┃咖啡┃体育",
     "type": 3,
     "api": "csp_SportsKafei",
     "indexs" : 0
-},
-{
-    "key": "88看球",
-    "name": "⚽┃看球┃体育",
-    "type": 3,
-    "api": "csp_Sports88",
-    "indexs" : 0
-},
-{
-    "key": "dr_txvm",
-    "name": "🆚┃腾讯┃RTV",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/QQtv.js"
-},
-{
-    "key": "dr_iqiyi",
-    "name": "🆚┃奇艺┃RTV",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/AQItv.js"
-},
-{
-    "key": "dr_MGtv",
-    "name": "🆚┃芒果┃RTV",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/MGtv.js"
-},
-{
-    "key": "dr_360",
-    "name": "🆚┃叁陆┃RTV",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/360.js"
 },
 {
     "key": "liuliys",
