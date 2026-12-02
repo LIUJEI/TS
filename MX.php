@@ -64,30 +64,23 @@
     "type": 3,
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/八戒.js"
 },
-
+{
+    "key": "dr_小鹿快看",
+    "name": "🈚┃小鹿┃影視",
+    "type": 3,
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/小鹿.js"
+},
 {
     "key": "dr_河豚",
-    "name": "🆚┃河豚┃秒播",
+    "name": "🆚┃河豚┃影視",
     "type": 3,
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/河豚.js"
-},
-{
-    "key": "dr_看剧AI",
-    "name": "🆚┃看剧┃影視",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/看剧AI.js"
-},
-{
-    "key": "dr_苹果",
-    "name": "🆚┃苹果┃影視",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/PY/苹果.py"
 },
 {
     "key": "dr_看客",
     "name": "🆚┃看客┃影視",
     "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/PY/看客.py"
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/看客.js"
 },
 {
     "key": "dr_MTYY",
@@ -144,12 +137,6 @@
    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/多多.js"
 },  
 {
-    "key": "dr_大马猴",
-    "name": "🆚┃马猴┃影視",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/马猴.js"
-},
-{
     "key": "dr_壹起看",
     "name": "🆚┃壹起┃影視",
     "type": 3,
@@ -178,12 +165,6 @@
     "name": "🆚┃剧圈┃影視",
     "type": 3,
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/剧圈.js"
-},
-{
-    "key": "dr_maple",
-    "name": "🆚┃枫叶┃影視",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/枫叶.js"
 },
 {
     "key": "dr_爱电影",
@@ -227,7 +208,6 @@
     "type": 3,
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/快映.js"
 },
-
 {
     "key": "dr_毒舌",
     "name": "🆚┃毒舌┃影視",
@@ -301,8 +281,14 @@
     "api":"https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/看戏.js"
 },
 {
+    "key": "dr_米诺",
+    "name": "🈚┃米诺┃影視",
+    "type": 3,
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/米诺.js"
+},
+{
     "key": "dr_鬼片",
-    "name": "🆚┃鬼片┃影視",
+    "name": "🆚┃外剧┃影視",
     "type": 3,
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/鬼片.js"
 },
@@ -313,8 +299,8 @@
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/PY/央视.py"
 },
 {
-    "key": "dr_天堂",
-    "name": "🆚┃天堂┃影視",
+    "key": "dr_苹果",
+    "name": "🆚┃苹果┃影視",
     "type": 3,
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/苹果.js"
 },
@@ -574,28 +560,40 @@
     "ext": "https://www.lovedan.net/api.php/provide/vod"
 },
 {
+    "key": "py_小鹿快看",
+    "name": "🈚┃小鹿┃C4K",
+    "type": 3,
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/PY/小鹿.py"
+},
+{
     "key": "py_山楂",
     "name": "🈚┃山楂┃C4K",
     "type": 3,
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/PY/山楂.py"
 },
 {
-    "key": "py_懂片帝",
-    "name": "🈚┃懂片┃C4K",
+    "key": "dr_dongpian",
+    "name": "🆚┃懂片┃C4K",
     "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/PY/懂片.py"
-},
-{
-    "key": "js_腾讯视频",
-    "name": "🈚┃企鹅┃C4K",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/qq4K.js"
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/懂片.js"
 },
 {
     "key": "py_咕噜",
     "name": "🈚┃咕噜┃C4K",
     "type": 3,
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/PY/咕噜.py"
+},
+{
+    "key": "py_腾讯视频",
+    "name": "🈚┃企鹅┃C4K",
+    "type": 3,
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/qq4K.js"
+},
+{
+    "key": "py_看剧AI",
+    "name": "🈚┃看剧┃C4K",
+    "type": 3,
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/看剧AI.js"
 },
 {
     "key":"csp_影探",
