@@ -95,6 +95,18 @@
    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/饭团.js"
 },
 {
+   "key": "dr_熊猫",
+   "name": "🆚┃熊猫┃秒播",
+   "type": 3,
+   "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/熊猫.js"
+},
+{
+   "key": "dr_C影院",
+   "name": "🆚┃青阳┃秒播",
+   "type": 3,
+   "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/C影院.js"
+},
+{
     "key": "dr_半日",
     "name": "🆚┃半日┃秒播",
     "type": 3,
@@ -185,10 +197,10 @@
     "api":"https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/蚂蚁.js"
 },
 {
-    "key": "开心影视",
-    "name": "🆚┃开心┃影視",
+    "key": "可视影视",
+    "name": "🆚┃可视┃影視",
     "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/开心.js"
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/可视.js"
 },
 {
     "key": "dr_农民影视",
@@ -287,6 +299,18 @@
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/米诺.js"
 },
 {
+    "key": "dr_苹果",
+    "name": "🆚┃苹果┃影視",
+    "type": 3,
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/苹果AI.js"
+},
+{
+    "key": "dr_dongpian",
+    "name": "🆚┃懂片┃影視",
+    "type": 3,
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/懂片.js"
+},
+{
     "key": "dr_鬼片",
     "name": "🆚┃外剧┃影視",
     "type": 3,
@@ -299,8 +323,8 @@
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/PY/央视.py"
 },
 {
-    "key": "dr_苹果",
-    "name": "🆚┃苹果┃影視",
+    "key": "dr_天堂",
+    "name": "🆚┃天堂┃影視",
     "type": 3,
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/苹果.js"
 },
@@ -572,10 +596,10 @@
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/PY/山楂.py"
 },
 {
-    "key": "dr_dongpian",
-    "name": "🆚┃懂片┃C4K",
+    "key": "py_懂片帝",
+    "name": "🈚┃懂片┃C4K",
     "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/懂片.js"
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/PY/懂片.py"
 },
 {
     "key": "py_咕噜",
@@ -626,13 +650,8 @@
     "indexs": 0
 }
 ],
+"parses": [
 "parses": [	
-
-{
-    "name": "麒麟",
-    "type": 1,
-    "url": "https://api.jxapi.cc/api/?key=e0df4139f1e7f09375e864cc4937570e&url="
-},
 {
     "name": "观潮",
     "type": 1,
@@ -642,26 +661,45 @@
     "name": "闪电",
     "type": 4,
     "url": "https://bfq.txnp.cn/excessive?url="
-},       
-{
-    "name": "咸鱼",
-    "type": 0,
-    "url": "https://jx.xymp4.cc/?url="
-},
-{
-    "name": "七七",
-    "type": 0,
-    "url": "https://jx.77flv.cc/?url="
 },
 {
     "name": "腾讯",
     "type": 1,
     "url": "http://zq0143yimmi.xian.zxtongshuo.cn/qq.php?url="
+},    
+{
+    "name":"8090g",
+    "url":"https://www.8090g.cn/jiexi/?url=",
+    "type":0,
+    "ext":{
+    "flag":["qiyi","imgo","爱奇艺","奇艺","qq","qq 预告及花絮","腾讯","youku","优酷","pptv","PPTV","letv","乐视","leshi","mgtv","芒果","sohu","xigua","fun","风行"]},
+    "header":{"User-Agent":"Mozilla/5.0"}
 },
 {
-    "name":"云解析",
+    "name": "云解",
+    "type": 0,
+    "url": "https://jx.yparse.com/index.php?url=",
+    "ext": {
+    "header": {
+    "user-agent": "Mozilla/5.0(Linux;Android13;V2049ABuild/TP1A.220624.014;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/116.0.0.0MobileSafari/537.36"}}
+},
+{
+    "name":"云播",
     "type":0,
-    "url":"https://yparse.ik9.cc/index.php?url="
+    "url":"https://jx.aidouer.net/?url=",
+    "ext":{
+    "header":{
+    "user-agent":"Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36",
+    "referer":"https://jiejie.uk/"}}
+},   
+{
+    "name": "飘逸",
+    "url": "https://www.playm3u8.cn/jiexi.php?url=",
+    "type": 0,
+    "ext": {
+    "flag": ["qiyi","imgo","爱奇艺","奇艺","qq","腾讯","youku","优酷","pptv","PPTV","letv","乐视","leshi","bilibili","哔哩哔哩","哔哩","mgtv","芒果","sohu","xigua","fun","风行"],
+    "header": {"User-Agent": "Mozilla/5.0"}},
+    "header": {"User-Agent": "Mozilla/5.0"}
 }],
 	
 "flags":["youku","qq","QQ","iqiyi","qiyi","letv","sohu","pptv","PPTV","mgtv","wasu","bilibili","m1905","seven","m78","mtv","sjs","dbs","yds","HNB","JL4K"],
