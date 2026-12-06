@@ -651,7 +651,7 @@
 }
 ],
 "parses": [
-"parses": [	
+
 {
     "name": "观潮",
     "type": 1,
