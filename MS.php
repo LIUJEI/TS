@@ -359,6 +359,34 @@
     "indexs" : 0
 },
 {
+    "key": "dr_腾云驾雾",
+    "name": "🐧┃腾讯┃官源",
+    "type": 3,
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/drpy2.min.js",
+    "ext": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YY/腾云.js"
+},
+{
+    "key": "dr_奇珍异兽",
+    "name": "🧃┃奇艺┃官源",
+    "type": 3,
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/drpy2.min.js",
+    "ext": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YY/奇珍.js"
+},
+{
+    "key": "dr_百忙无果",
+    "name": "🥭┃芒果┃官源",
+    "type": 3,
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/drpy2.min.js",
+    "ext": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YY/百忙.js"
+},
+{
+    "key": "dr_优酷",
+    "name": "🧲┃优酷┃官源",
+    "type": 3,
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/drpy2.min.js",
+    "ext": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YY/优酷.js"
+},
+{
     "key": "liuliys",
     "name": "🇨🇳┣☪琉✿璃┫专用",
     "type": 3,
@@ -376,39 +404,53 @@
 ],
 "parses": [	
 {
-    "name": "麒麟",
-    "type": 1,
-    "url": "https://api.jxapi.cc/api/?key=e0df4139f1e7f09375e864cc4937570e&url="
-},
-{
     "name": "观潮",
     "type": 1,
     "url": "http://zxy-th1.jsszks.dpdns.org:8090/?url="
 },
 {
-    "name": "急速",
-    "type": 1,
-    "url": "https://test1.12321app.com/daoliansiquanjia.php?url="
-},
-{
     "name": "闪电",
-    "type": 0,
+    "type": 4,
     "url": "https://bfq.txnp.cn/excessive?url="
-},       
-{
-    "name": "咸鱼",
-    "type": 0,
-    "url": "https://jx.xymp4.cc/?url="
 },
 {
-    "name": "七七",
-    "type": 0,
-    "url": "https://jx.77flv.cc/?url="
-},
+    "name": "腾讯",
+    "type": 1,
+    "url": "http://zq0143yimmi.xian.zxtongshuo.cn/qq.php?url="
+},    
 {
-    "name":"云解析",
+    "name":"8090g",
+    "url":"https://www.8090g.cn/jiexi/?url=",
     "type":0,
-    "url":"https://yparse.ik9.cc/index.php?url="
+    "ext":{
+    "flag":["qiyi","imgo","爱奇艺","奇艺","qq","qq 预告及花絮","腾讯","youku","优酷","pptv","PPTV","letv","乐视","leshi","mgtv","芒果","sohu","xigua","fun","风行"]},
+    "header":{"User-Agent":"Mozilla/5.0"}
+},
+{
+    "name": "云解",
+    "type": 0,
+    "url": "https://jx.yparse.com/index.php?url=",
+    "ext": {
+    "header": {
+    "user-agent": "Mozilla/5.0(Linux;Android13;V2049ABuild/TP1A.220624.014;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/116.0.0.0MobileSafari/537.36"}}
+},
+{
+    "name":"云播",
+    "type":0,
+    "url":"https://jx.aidouer.net/?url=",
+    "ext":{
+    "header":{
+    "user-agent":"Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36",
+    "referer":"https://jiejie.uk/"}}
+},   
+{
+    "name": "飘逸",
+    "url": "https://www.playm3u8.cn/jiexi.php?url=",
+    "type": 0,
+    "ext": {
+    "flag": ["qiyi","imgo","爱奇艺","奇艺","qq","腾讯","youku","优酷","pptv","PPTV","letv","乐视","leshi","bilibili","哔哩哔哩","哔哩","mgtv","芒果","sohu","xigua","fun","风行"],
+    "header": {"User-Agent": "Mozilla/5.0"}},
+    "header": {"User-Agent": "Mozilla/5.0"}
 }],
 	
 "flags":["youku","qq","QQ","iqiyi","qiyi","letv","sohu","pptv","PPTV","mgtv","wasu","bilibili","m1905","seven","m78","mtv","sjs","dbs","yds","HNB","JL4K"],
