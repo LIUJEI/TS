@@ -2,7 +2,7 @@
 /*-----------------------JAR包接口&壁纸接口(可替换)-----------------------*/
 
   "warningText":"💕永久完全免费，切勿付费购买💕",  
-  "spider": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/JAR/MX.jar;md5;838FBE72364335C3380C810C4BEEF2C7",
+  "spider": "https://gitee.com/lyun_1_0/TS/raw/main/JAR/MX.jar;md5; 80AA7E5FBD8EF6AAC4227D942069DEFA",
   "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
 
@@ -107,16 +107,22 @@
    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/C影院.js"
 },
 {
+   "key": "dr_秒看",
+   "name": "🆚┃秒看┃秒播",
+   "type": 3,
+   "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/秒看.js"
+},
+{
+   "key": "dr_咖咖",
+   "name": "🆚┃咖啡┃秒播",
+   "type": 3,
+   "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/咖咖.js"
+},
+{
     "key": "dr_半日",
     "name": "🆚┃半日┃秒播",
     "type": 3,
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/半日.js"
-},
-{
-    "key": "dr_瓜子",
-    "name": "🆚┃瓜子┃秒播",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/瓜子.js"
 },
 {
     "key": "dr_追剧影视",
@@ -148,12 +154,6 @@
    "type": 3,
    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/多多.js"
 },  
-{
-    "key": "dr_壹起看",
-    "name": "🆚┃壹起┃影視",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/壹起.js"
-},
 {
     "key": "dr_厂长",
     "name": "🆚┃厂长┃影視",
@@ -233,12 +233,6 @@
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/蓝鸟.js"
 },
 {
-    "key": "dr_蓝鹰",
-    "name": "🆚┃蓝鹰┃影視",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/蓝鹰.js"
-},
-{
     "key": "dr_好看",
     "name": "🆚┃好看┃影視",
     "type": 3,
@@ -269,12 +263,6 @@
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/嫖鸭.js"
 },
 {
-    "key": "dr_猎手影视",
-    "name": "🆚┃猎手┃影視",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/猎手.js"
-},
-{
     "key": "dr_加菲猫",
     "name": "🆚┃菲猫┃影視",
     "type": 3,
@@ -299,12 +287,6 @@
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/米诺.js"
 },
 {
-    "key": "dr_苹果",
-    "name": "🆚┃苹果┃影視",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/苹果AI.js"
-},
-{
     "key": "dr_dongpian",
     "name": "🆚┃懂片┃影視",
     "type": 3,
@@ -317,14 +299,8 @@
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/鬼片.js"
 },
 {
-    "key": "dr_央视",
-    "name": "🈚┃央视┃栏目",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/PY/央视.py"
-},
-{
-    "key": "dr_天堂",
-    "name": "🆚┃天堂┃影視",
+    "key": "dr_苹果",
+    "name": "🆚┃苹果┃影視",
     "type": 3,
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/苹果.js"
 },
@@ -357,30 +333,6 @@
     "name": "🆚┃华数┃视频",
     "type": 3,
     "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/华数.js"
-},
-{
-    "key": "dr_txvm",
-    "name": "🆚┃腾讯┃RTV",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/QQtv.js"
-},
-{
-    "key": "dr_iqiyi",
-    "name": "🆚┃奇艺┃RTV",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/AQItv.js"
-},
-{
-    "key": "dr_MGtv",
-    "name": "🆚┃芒果┃RTV",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/MGtv.js"
-},
-{
-    "key": "dr_360",
-    "name": "🆚┃叁陆┃RTV",
-    "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/360.js"
 },
 {
     "key": "dr_星芽[短]",
@@ -500,88 +452,28 @@
     "changeable":0
 },
 {
-    "key": "csp_巨量资源",
-    "name": "🆑┃巨量┃影院",
+    "key": "dr_txvm",
+    "name": "🆚┃腾讯┃RTV",
     "type": 3,
-    "api": "csp_CAiys",
-    "ext": "https://api.juliang.live/api/provide/vod"
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/QQtv.js"
 },
 {
-    "key": "csp_优质资源",
-    "name": "🆑┃优质┃影院",
+    "key": "dr_iqiyi",
+    "name": "🆚┃奇艺┃RTV",
     "type": 3,
-    "api": "csp_CAiys",
-    "ext": "https://api.yyzy-tv.vip/inc/api_mac10_all.php"
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/AQItv.js"
 },
 {
-    "key": "csp_非凡资源",
-    "name": "🆑┃非凡┃影院",
+    "key": "dr_MGtv",
+    "name": "🆚┃芒果┃RTV",
     "type": 3,
-    "api": "csp_CAiys",
-    "ext": "http://ffzy.tv/api.php/provide/vod"
-}, 
-{
-    "key": "csp_吉吉资源",
-    "name": "🆑┃吉吉┃影院",
-    "type": 3,
-    "api": "csp_CAiys",
-    "ext": "https://caiji.jjzyapi.com/api.php/provide/vod"
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/MGtv.js"
 },
 {
-    "key": "csp_无尽资源",
-    "name": "🆑┃无尽┃影院",
+    "key": "dr_360",
+    "name": "🆚┃叁陆┃RTV",
     "type": 3,
-    "api": "csp_CAiys",
-    "ext": "https://api.wujinapi.me/api.php/provide/vod"
-},
-{
-    "key": "csp_360资源",
-    "name": "🆑┃三六┃影院",
-    "type": 3,
-    "api": "csp_CAiys",
-    "ext": "https://360zy.com/api.php/provide/vod"
-}, 
-{
-    "key": "csp_爱奇艺",
-    "name": "🆑┃爱奇┃艺采",
-    "type": 3,
-    "api": "csp_CAiys",
-    "ext": "https://www.iqiyizyapi.com/api.php/provide/vod"
-},
-{
-    "key": "csp_创享影院",
-    "name": "🆑┃创享┃影院",
-    "type": 3,
-    "api": "csp_CAiys",
-    "ext": "https://ys.cxkjg.cn/api/provide/vod"
-},
-{
-    "key": "csp_龙马影院",
-    "name": "🆑┃龙马┃影院",
-    "type": 3,
-    "api": "csp_CAiys",
-    "ext": "http://jhysj.jiaheyy.top/api.php/provide/vod"
-},
-{
-    "key": "csp_虎牙影院",
-    "name": "🆑┃虎牙┃影院",
-    "type": 3,
-    "api": "csp_CAiys",
-    "ext": "https://www.huyaapi.com/api.php/provide/vod"
-},
-{
-    "key": "csp_西瓜影院",
-    "name": "🆑┃西瓜┃影院",
-    "type": 3,
-    "api": "csp_CAiys",
-    "ext": "https://xiguazy.tv/api.php/provide/vod"
-},
-{
-    "key": "csp_艾旦资源",
-    "name": "🆑┃艾旦┃影视",
-    "type": 3,
-    "api": "csp_CAiys",
-    "ext": "https://www.lovedan.net/api.php/provide/vod"
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/YS/360.js"
 },
 {
     "key": "py_小鹿快看",
@@ -635,6 +527,287 @@
     "indexs": 0
 },
 {
+    "key": "BPQ_低端影视",
+    "name": "🆑┃低端┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/低端影视.json"
+},
+{
+    "key": "BPQ_爱意影视",
+    "name": "🆑┃爱意┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/爱意影视.json"
+},
+{
+    "key": "BPQ_兄师影视",
+    "name": "🆑┃兄师┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/兄师影视.json"
+},
+{
+    "key": "BPQ_壹帆影视",
+    "name": "🆑┃壹帆┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/壹帆影视.json"
+},
+{
+    "key": "BPQ_皮皮影视",
+    "name": "🆑┃皮皮┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/皮皮影视.json"
+},
+{
+    "key": "BPQ_观威影视",
+    "name": "🆑┃观威┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/观威影视.json"
+},
+{
+    "key": "BPQ_飞鱼影视",
+    "name": "🆑┃飞鱼┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/飞鱼影视.json"
+},
+{
+    "key": "BPQ_琪琪影视",
+    "name": "🆑┃琪琪┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/琪琪影视.json"
+},
+{
+    "key": "BPQ_蜂鸟影视",
+    "name": "🆑┃蜂鸟┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/蜂鸟影视.json"
+},
+{
+    "key": "BPQ_清高影视",
+    "name": "🆑┃清高┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/清高影视.json"
+},
+{
+    "key": "BPQ_奇游影视",
+    "name": "🆑┃奇游┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/奇游影视.json"
+},
+{
+    "key": "BPQ_蘑菇影视",
+    "name": "🆑┃蘑菇┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/蘑菇影视.json"
+},
+{
+    "key": "BPQ_篮筐影视",
+    "name": "🆑┃篮筐┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/篮筐影视.json"
+},
+{
+    "key": "BPQ_集子的得到",
+    "name": "🆑┃飞马┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/飞马影视.json"
+},
+{
+    "key": "BPQ_00光风",
+    "name": "🆑┃光棍┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/光棍影视.json"
+},
+{
+    "key": "BPQ_全视影视",
+    "name": "🆑┃全视┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/全视影视.json"
+},
+{
+    "key": "BPQ_水牛影视",
+    "name": "🆑┃水牛┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/水牛影视.json"
+},
+{
+    "key": "BPQ_线卡影视",
+    "name": "🆑┃线卡┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/线卡影视.json"
+},
+{
+    "key": "BPQ_番茄",
+    "name": "🆑┃番茄┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/番茄影视.json"
+},
+{
+    "key": "BPQ_快剧屋",
+    "name": "🆑┃快剧┃影院",
+    "type": 3,
+    "api": "csp_XBPQ",
+    "ext": "http://xn--oev29b.top/files/json/快剧影视.json"
+},
+{
+    "key": "csp_kxyy",
+    "name": "🆑┃开心┃影院",
+    "type": 3,
+    "api": "csp_Webys",
+    "ext": "http://box.iqinu.com/json/rule/kxyy.json"
+},
+{
+    "key": "csp_yxxq35",
+    "name": "🆑┃映像┃星球",
+    "type": 3,
+    "api": "csp_Webys",
+    "ext": "http://box.iqinu.com/json/rule/yxxq35.json"
+},
+{
+    "key": "csp_dmyy13",
+    "name": "🆑┃大米┃星球",
+    "type": 3,
+    "api": "csp_Webys",
+    "ext": "http://box.iqinu.com/json/rule/dmyy13.json"
+},
+{
+    "key": "csp_sdzemu",
+    "name": "🆑┃努努┃影院",
+    "type": 3,
+    "api": "csp_Webys",
+    "ext": "http://box.iqinu.com/json/rule/sdzemu.json"
+},
+{
+    "key": "csp_555k64",
+    "name": "🆑┃三五┃电影",
+    "type": 3,
+    "api": "csp_Webys",
+    "ext": "http://box.iqinu.com/json/rule/555k64.json"
+},
+{
+    "key": "csp_77dpw",
+    "name": "🆑┃66大┃片网",
+    "type": 3,
+    "api": "csp_Webys",
+    "ext": "http://box.iqinu.com/json/rule/77dpw.json"
+},
+{
+    "key": "csp_bttwo",
+    "name": "🆑┃两个┃影院",
+    "type": 3,
+    "api": "csp_Webys",
+    "ext": "http://box.iqinu.com/json/rule/bttwo.json"
+},
+{
+    "key": "csp_kpkuang",
+    "name": "🆑┃看片┃狂人",
+    "type": 3,
+    "api": "csp_Webys",
+    "ext": "http://box.iqinu.com/json/rule/kpkuang.json"
+},
+{
+    "key":"爬虫影视",
+    "name":"🆑┃爬虫┃影院",
+    "type":3,
+    "api": "csp_CAiys",
+    "ext": "https://dy.7772888.xyz/api.php/tvbox"
+},
+{
+    "key":"木吉资源",
+    "name":"🆑┃木吉┃影院",
+    "type":3,
+    "api": "csp_CAiys",
+    "ext": "https://mujiziyuan00.com/api.php/provide/vod"
+},
+{
+    "key":"芒果资源",
+    "name":"🆑┃芒果┃影院",
+    "type":3,
+    "api": "csp_CAiys",
+    "ext": "https://caiji.mgzyapi.com/api.php/provide/vod"
+},
+{
+    "key":"大众资源",
+    "name":"🆑┃大众┃影院",
+    "type":3,
+    "api": "csp_CAiys",
+    "ext": "https://dzzy.com/api.php/provide/vod/"
+    
+},
+{
+    "key": "csp_家和影院",
+    "name": "🆑┃家和┃影院",
+    "type": 3,
+    "api": "csp_CAiys",
+    "ext": "http://jhysj.jiaheyy.top/api.php/provide/vod"
+},
+{
+    "key": "csp_巨量资源",
+    "name": "🆑┃巨量┃影院",
+    "type": 3,
+    "api": "csp_CAiys",
+    "ext": "https://api.juliang.live/api/provide/vod"
+},
+{
+    "key": "csp_优质资源",
+    "name": "🆑┃优质┃影院",
+    "type": 3,
+    "api": "csp_CAiys",
+    "ext": "https://api.yyzy-tv.vip/inc/api_mac10_all.php"
+},
+{
+    "key": "csp_非凡资源",
+    "name": "🆑┃非凡┃影院",
+    "type": 3,
+    "api": "csp_CAiys",
+    "ext": "http://ffzy.tv/api.php/provide/vod"
+}, 
+{
+    "key": "csp_吉吉资源",
+    "name": "🆑┃吉吉┃影院",
+    "type": 3,
+    "api": "csp_CAiys",
+    "ext": "https://caiji.jjzyapi.com/api.php/provide/vod"
+},
+{
+    "key": "csp_360资源",
+    "name": "🆑┃三六┃影院",
+    "type": 3,
+    "api": "csp_CAiys",
+    "ext": "https://360zy.com/api.php/provide/vod"
+}, 
+{
+    "key": "csp_无尽资源",
+    "name": "🆑┃无尽┃影院",
+    "type": 3,
+    "api": "csp_CAiys",
+    "ext": "https://api.wujinapi.me/api.php/provide/vod"
+},
+{
+    "key": "csp_艾旦资源",
+    "name": "🆑┃艾旦┃影视",
+    "type": 3,
+    "api": "csp_CAiys",
+    "ext": "https://www.lovedan.net/api.php/provide/vod"
+},
+{
     "key": "ConfigCenter",
     "name": "🇨🇳┣☪公✿告┫信息",
     "type": 3,
@@ -651,7 +824,7 @@
 }
 ],
 "parses": [
-
+    
 {
     "name": "观潮",
     "type": 1,
@@ -706,9 +879,17 @@
 	
 "lives": [
 {
+    "name": "📺魔盒💓咪咕",
+	"type": 0,
+	"url": "https://gh-proxy.com/https://raw.githubusercontent.com/LIUJEI/TB/master/drpy/mgzb.txt",
+	"epg":"http://epg.52sw.top:668/?ch={name}&date={date}",
+    "logo":"https://gongdian.top/tv/taibiao/{name}.png"
+},
+{
     "name": "📺魔盒💓直播",
     "type":0,
     "url":"https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/yyzb.php",
-    "changeable": 0
+    "epg":"http://epg.52sw.top:668/?ch={name}&date={date}",
+    "logo":"https://gongdian.top/tv/taibiao/{name}.png"
 }],
 "ads": ["wan.51img1.com","iqiyi.hbuioo.com","vip.ffzyad.com"]}
