@@ -15,10 +15,9 @@
 },
 {
     "key": "csp_YGP",
-    "name": "🎬┣新片┫预告",
+    "name": "🎬┣电视┫直播",
     "type": 3,
-    "api": "csp_YGP",
-    "indexs": 0
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/glzb.js"
 },
 {
     "key": "csp_热播",
