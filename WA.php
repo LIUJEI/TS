@@ -1,11 +1,13 @@
 {
-  "spider": "https://gitee.com/lyun_1_0/TS/raw/main/JAR/WA.jar;md5;D9CABFEE3BD1CF234B658606078DD4B4",
+  /*-----------------------JAR包接口&壁纸接口(可替换)-----------------------*/
+  "spider": "https://gitee.com/lyun_1_0/TS/raw/main/WA.jar;md5;2ED0ABC3A503F5A990486BE794BA4565",
   "logo": "https://file.icve.com.cn/file_doc/945/35/EC508FBD046D33EC4832BB76B63B6C94.gif",
   "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
-  "sites": [
+//数据接口====================================网站===============================================
+"sites": [
 {
-    "name": "🔥┃豆瓣┃推荐",
+    "name": "🎬┣豆瓣┫推荐",
     "key": "Douban",
     "type": 3,
     "api": "csp_DoubanAmns",
@@ -13,35 +15,49 @@
     "ext": "Douban"
 },
 {
-    "name": "更新日期:【侏罗纪】",
+    "name": "🎬┣电视┫首页",
     "key": "Y360",
     "type": 3,
     "api": "csp_Y360Amns",
     "ext": "Y360"
 },
 {
-    "name": "🔥┃经典┃推荐",
+    "key": "WexAiPingGuo",
+    "name": "🍏┃苹果┃秒播",
+    "type": 3,
+    "api": "csp_PingGuo",
+    "indexs": 0
+},
+{
+    "name": "🔥┃欣欣┃秒播",
     "key": "Xxxg",
     "type": 3,
     "api": "csp_XxxgAmns",
     "ext": "Xxxg"
 },
 {
-    "name": "🔆┃热播┃快速",
-    "key": "Rbys",
+    "key": "WexAiGuLu",
+    "name": "🍩┃咕噜┃4K",
     "type": 3,
-    "api": "csp_RbysAmns",
-    "ext": "Rbys"
+    "api": "csp_GuLu",
+    "indexs": 0
 },
 {
-    "name": "🍿┃橘汁┃4 K",
+    "key": "下饭",
+    "name": "🍘┃下饭┃4K",
+    "type": 3,
+    "api": "csp_XiaFan",
+    "indexs": 0
+},
+{
+    "name": "🍿┃橘汁┃4K",
     "key": "AppPtbJuzhi",
     "type": 3,
     "api": "csp_AppPtbAmns",
     "ext": "Juzhi"
 },
 {
-    "name": "🍿┃梦栖┃4 K",
+    "name": "🍿┃梦栖┃4K",
     "key": "AppMq",
     "type": 3,
     "api": "csp_AppMqAmns",
@@ -118,67 +134,74 @@
     "ext": "AppV7Xhr"
 },
 {
-    "name": "🚀┃韩剧┃秒播",
+    "name": "🔆┃热播┃秒播",
+    "key": "Rbys",
+    "type": 3,
+    "api": "csp_RbysAmns",
+    "ext": "Rbys"
+},
+{
+    "name": "🔆┃韩剧┃秒播",
     "key": "Hxq",
     "type": 3,
     "api": "csp_HxqAmns",
     "indexs": 0
 },
 {
-    "name": "🚀┃瓜子┃秒播",
+    "name": "🔆┃瓜子┃秒播",
     "key": "Guazi",
     "type": 3,
     "api": "csp_GuaziAmns",
     "ext": "Guazi"
 },
 {
-    "name": "🚀┃金牌┃秒播",
+    "name": "🔆┃金牌┃秒播",
     "key": "JinPai",
     "type": 3,
     "api": "csp_JinPaiAmns",
     "indexs": 0
 },
 {
-    "name": "🚀┃冬天┃秒播",
+    "name": "🔆┃冬天┃秒播",
     "key": "NewGrV2",
     "type": 3,
     "api": "csp_NewGrV2Amns",
     "ext": "NewGrV2"
 },
 {
-    "name": "🛸┃厂长┃蓝光",
-    "key": "Czzy",
-    "type": 3,
-    "api": "csp_CzzyAmns",
-    "ext": "Czzy"
-},
-{
-    "name": "🛸┃LBV┃蓝光",
-    "key": "Libvio",
-    "type": 3,
-    "api": "csp_LibvioAmns",
-    "ext": "Libvio"
-},
-{
-    "name": "🔆┃雪梨┃快速",
+    "name": "🔆┃雪梨┃秒播",
     "key": "AppPtbXpguo",
     "type": 3,
     "api": "csp_AppPtbAmns",
     "ext": "Xpguo"
 },
 {
-    "name": "🔆┃杜北┃快速",
+    "name": "🔆┃杜北┃秒播",
     "key": "Dubk",
     "type": 3,
     "api": "csp_DubkAmns",
     "ext": "Dubk"
 },
 {
-    "name": "🔆┃荐片┃快速",
+    "name": "🔆┃荐片┃秒播",
     "key": "JPian",
     "type": 3,
     "api": "csp_JPianAmns",
     "ext": "JPian"
+},
+{
+    "name": "🔆┃厂长┃蓝光",
+    "key": "Czzy",
+    "type": 3,
+    "api": "csp_CzzyAmns",
+    "ext": "Czzy"
+},
+{
+    "name": "🔆┃LBV┃蓝光",
+    "key": "Libvio",
+    "type": 3,
+    "api": "csp_LibvioAmns",
+    "ext": "Libvio"
 },
 {
     "name": "🔆┃爱看┃采集",
@@ -188,21 +211,14 @@
     "indexs": 0
 },
 {
-    "name": "🌍┃爱瓜┃墙外",
+    "name": "🔆┃爱瓜┃快速",
     "key": "AiGua",
     "type": 3,
     "api": "csp_AiGuaAmns",
     "indexs": 0
 },
 {
-    "name": "🌍┃壹帆┃墙外",
-    "key": "Aiyf",
-    "type": 3,
-    "api": "csp_AiyfAmns",
-    "indexs": 0
-},
-{
-    "name": "📽️┃嗷嗚┃短剧",
+    "name": "♨️┃嗷嗚┃短剧",
     "key": "DjHggg",
     "type": 3,
     "api": "csp_HgggAmns",
@@ -210,49 +226,49 @@
     "genre": "shortdrama"
 },
 {
-    "name": "📽️┃豪堪┃短剧",
+    "name": "♨️┃豪堪┃短剧",
     "key": "HHkk",
     "type": 3,
     "api": "csp_HHkkAmns",
     "genre": "shortdrama"
 },
 {
-    "name": "📽️┃盒马┃短剧",
+    "name": "♨️┃盒马┃短剧",
     "key": "Hema",
     "type": 3,
     "api": "csp_HemaAmns",
     "genre": "shortdrama"
 },
 {
-    "name": "📽️┃拜拜┃短剧",
+    "name": "♨️┃拜拜┃短剧",
     "key": "Bddj",
     "type": 3,
     "api": "csp_BddjAmns",
     "genre": "shortdrama"
 },
 {
-    "name": "📽️┃围观┃短剧",
+    "name": "♨️┃围观┃短剧",
     "key": "Wgdj",
     "type": 3,
     "api": "csp_WgdjAmns",
     "genre": "shortdrama"
 },
 {
-    "name": "📽️┃喵喵┃短剧",
+    "name": "♨️┃喵喵┃短剧",
     "key": "Qmdj",
     "type": 3,
     "api": "csp_QmdjAmns",
     "genre": "shortdrama"
 },
 {
-    "name": "📽️┃星星┃短剧",
+    "name": "♨️┃星星┃短剧",
     "key": "Xydj",
     "type": 3,
     "api": "csp_XydjAmns",
     "genre": "shortdrama"
 },
 {
-    "name": "📽️┃短剧┃推荐",
+    "name": "♨️┃短剧┃推荐",
     "key": "Hgdh",
     "type": 3,
     "api": "csp_HgdhAmns",
@@ -415,28 +431,28 @@
     "cookie": ""}
 },
 {
-    "name": "📖┃嗷嗚┃听书",
+    "name": "📗┃嗷嗚┃听书",
     "key": "TSaowu",
     "type": 3,
     "api": "csp_TSaowuAmns",
     "indexs": 0
 },
 {
-    "name": "📖┃富强┃听书",
+    "name": "📗┃富强┃听书",
     "key": "TSty",
     "type": 3,
     "api": "csp_TStyAmns",
     "indexs": 0
 },
 {
-    "name": "📖┃文明┃听书",
+    "name": "📗┃文明┃听书",
     "key": "TStzg",
     "type": 3,
     "api": "csp_TStzgAmns",
     "indexs": 0
 },
 {
-    "name": "📖┃下饭┃推荐",
+    "name": "📗┃下饭┃听书",
     "key": "Xfdh",
     "type": 3,
     "api": "csp_XfdhAmns",
@@ -471,112 +487,112 @@
     "genre": "music"
 },
 {
-    "name": "⚙️┃配置┃中心",
+    "name": "💼┃配置┃中心",
     "key": "MyConfig",
     "type": 3,
     "api": "csp_AAConfigAmns",
     "indexs": 0
 },
 {
-    "name": "📂️┃资源┃中心",
+    "name": "💼┃资源┃中心",
     "key": "MyAll",
     "type": 3,
     "api": "csp_MyAllAmns",
     "indexs": 0
 },
 {
-    "name": "🌟┃玩偶┃4 K",
+    "name": "🎯┃玩偶┃4 K",
     "key": "woWogg",
     "type": 3,
     "api": "csp_WoggAmns",
     "ext": "woWogg"
 },
 {
-    "name": "🌟┃木偶┃4 K",
+    "name": "🎯┃木偶┃4 K",
     "key": "moWobg",
     "type": 3,
     "api": "csp_WobgAmns",
     "ext": "moWobg"
 },
 {
-    "name": "💎┃花卷┃4 K",
+    "name": "🎯┃花卷┃4 K",
     "key": "PanHj",
     "type": 3,
     "api": "csp_PanHjAmns",
     "ext": "PanHj"
 },
 {
-    "name": "💎┃多多┃4 K",
+    "name": "🎯┃多多┃4 K",
     "key": "ddWobg",
     "type": 3,
     "api": "csp_WobgAmns",
     "ext": "ddWobg"
 },
 {
-    "name": "💎┃虎斑┃4 K",
+    "name": "🎯┃虎斑┃4 K",
     "key": "hbWobg",
     "type": 3,
     "api": "csp_WobgAmns",
     "ext": "hbWobg"
 },
 {
-    "name": "💎┃蜡笔┃4 K",
+    "name": "🎯┃蜡笔┃4 K",
     "key": "lbWobg",
     "type": 3,
     "api": "csp_WobgAmns",
     "ext": "lbWobg"
 },
 {
-    "name": "💎️┃闪电┃4 K",
+    "name": "🎯┃闪电┃4 K",
     "key": "sdWobg",
     "type": 3,
     "api": "csp_WobgAmns",
     "ext": "sdWobg"
 },
 {
-    "name": "💎┃Sed┃4 K",
+    "name": "🎯┃Sed┃4 K",
     "key": "SeedHub",
     "type": 3,
     "api": "csp_SeedHubAmns",
     "ext": "SeedHub"
 },
 {
-    "name": "💎┃观影┃4 K",
+    "name": "🎯┃观影┃4 K",
     "key": "Gying",
     "type": 3,
     "api": "csp_GyingAmns",
     "indexs": 0
 },
 {
-    "name": "💎┃七味┃4 K",
+    "name": "🎯┃七味┃4 K",
     "key": "Qiwei",
     "type": 3,
     "api": "csp_QiweiAmns",
     "ext": "Qiwei"
 },
 {
-    "name": "💎┃原盘┃4 K",
+    "name": "🎯┃原盘┃4 K",
     "key": "Zhinan",
     "type": 3,
     "api": "csp_ZhinanAmns",
     "ext": "Zhinan"
 },
 {
-    "name": "💎┃逸动┃4 K",
+    "name": "🎯┃逸动┃4 K",
     "key": "SheQuyd",
     "type": 3,
     "api": "csp_SheQuydAmns",
     "indexs": 0
 },
 {
-    "name": "💎┃123┃4 K",
+    "name": "🎯┃123┃4 K",
     "key": "SheQu123",
     "type": 3,
     "api": "csp_SheQu123Amns",
     "indexs": 0
 },
 {
-    "name": "💎┃蜗牛┃4 K",
+    "name": "🎯┃蜗牛┃4 K",
     "key": "SheQuwon",
     "type": 3,
     "api": "csp_SheQuwonAmns",
