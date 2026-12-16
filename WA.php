@@ -1,6 +1,6 @@
 {
   /*-----------------------JAR包接口&壁纸接口(可替换)-----------------------*/
-  "spider": "https://gitee.com/lyun_1_0/TS/raw/main/WA.jar;md5;2ED0ABC3A503F5A990486BE794BA4565",
+  "spider": "https://gitee.com/lyun_1_0/TS/raw/main/JAR/WA.jar;md5;D9CABFEE3BD1CF234B658606078DD4B4",
   "logo": "https://file.icve.com.cn/file_doc/945/35/EC508FBD046D33EC4832BB76B63B6C94.gif",
   "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
@@ -20,34 +20,6 @@
     "type": 3,
     "api": "csp_Y360Amns",
     "ext": "Y360"
-},
-{
-    "key": "WexAiPingGuo",
-    "name": "🍏┃苹果┃秒播",
-    "type": 3,
-    "api": "csp_PingGuo",
-    "indexs": 0
-},
-{
-    "name": "🔥┃欣欣┃秒播",
-    "key": "Xxxg",
-    "type": 3,
-    "api": "csp_XxxgAmns",
-    "ext": "Xxxg"
-},
-{
-    "key": "WexAiGuLu",
-    "name": "🍩┃咕噜┃4K",
-    "type": 3,
-    "api": "csp_GuLu",
-    "indexs": 0
-},
-{
-    "key": "下饭",
-    "name": "🍘┃下饭┃4K",
-    "type": 3,
-    "api": "csp_XiaFan",
-    "indexs": 0
 },
 {
     "name": "🍿┃橘汁┃4K",
@@ -134,6 +106,13 @@
     "ext": "AppV7Xhr"
 },
 {
+    "name": "🥨┃新兴┃秒播",
+    "key": "Xxxg",
+    "type": 3,
+    "api": "csp_XxxgAmns",
+    "ext": "Xxxg"
+},
+{
     "name": "🔆┃热播┃秒播",
     "key": "Rbys",
     "type": 3,
@@ -197,21 +176,14 @@
     "ext": "Czzy"
 },
 {
-    "name": "🔆┃LBV┃蓝光",
-    "key": "Libvio",
-    "type": 3,
-    "api": "csp_LibvioAmns",
-    "ext": "Libvio"
-},
-{
-    "name": "🔆┃爱看┃采集",
+    "name": "🔆┃爱看┃蓝光",
     "key": "AiBot",
     "type": 3,
     "api": "csp_AiBotAmns",
     "indexs": 0
 },
 {
-    "name": "🔆┃爱瓜┃快速",
+    "name": "🔆┃爱瓜┃蓝光",
     "key": "AiGua",
     "type": 3,
     "api": "csp_AiGuaAmns",
@@ -639,45 +611,6 @@
     "playerType": 2,
     "url": "http://193.123.86.190:14888/TV/iptv.php",
     "ua": "bingcha/1.1 (mianfeifenxiang) "
-},
-{
-    "key": "KafLive",
-    "name": "咖啡体育",
-    "type": 3,
-    "api": "csp_KafLiveAmns",
-    "playerType": 2
-},
-{
-    "name": "虎牙一起看",
-    "type": 0,
-    "url": "https://sub.ottiptv.cc/huyayqk.m3u",
-    "playerType": 2,
-    "timeout": 10,
-    "ua": "okHttp/Mod-1.5.0.0"
-},
-{
-    "name": "斗鱼一起看",
-    "type": 0,
-    "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
-    "playerType": 2,
-    "timeout": 10,
-    "ua": "okHttp/Mod-1.5.0.0"
-},
-{
-    "name": "B站直播",
-    "type": 0,
-    "url": "https://sub.ottiptv.cc/bililive.m3u",
-    "playerType": 2,
-    "timeout": 10,
-    "ua": "okHttp/Mod-1.5.0.0"
-},
-{
-    "name": "YY轮播",
-    "type": 0,
-    "url": "https://sub.ottiptv.cc/yylunbo.m3u",
-    "playerType": 2,
-    "timeout": 10,
-    "ua": "okHttp/Mod-1.5.0.0"
 }],
 "parses": [
 {
