@@ -1,6 +1,6 @@
 {
   /*-----------------------JAR包接口&壁纸接口(可替换)-----------------------*/
-    "spider": "./JAR/MS.jar;md5;B48AB3A839E147E5468B3794AA23E28F",
+    "spider": "https://gitee.com/lyun_1_0/TS/raw/main/JAR/MS.jar;md5;B48AB3A839E147E5468B3794AA23E28F",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -14,10 +14,11 @@
     "indexs": 0
 },
 {
-    "key": "csp_YGP",
+    "key": "csp_Dszb",
     "name": "🎬┣电视┫直播",
     "type": 3,
-    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/glzb.js"
+    "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/glzb.js",
+    "indexs": 0
 },
 {
     "key": "csp_热播",
@@ -490,9 +491,20 @@
 ],
 "parses": [	
 {
-    "name": "观潮",
-    "type": 1,
-    "url": "http://zxy-th1.jsszks.dpdns.org:8090/?url="
+    "name":"云播",
+    "type":0,
+    "url":"https://jx.aidouer.net/?url=",
+    "ext":{"referer":"https://jiejie.uk/"}
+},
+{
+    "name": "淘片",
+    "type": 0,
+    "url": "https://jx.yparse.com/index.php?url="
+},
+{
+    "name": "云解",
+    "type": 0,
+    "url": "https://yparse.ik9.cc/index.php?url="
 },
 {
     "name": "闪电",
@@ -505,16 +517,6 @@
     "url":"https://www.8090g.cn/jiexi/?url="
 },   
 {
-    "name": "云解",
-    "type": 0,
-    "url": "https://yparse.ik9.cc/index.php?url="
-},
-{
-    "name": "淘片",
-    "type": 0,
-    "url": "https://jx.yparse.com/index.php?url="
-},
-{
     "name": "七七",
     "type": 0,
     "url": "https://jx.77flv.cc/?url="
@@ -525,35 +527,34 @@
     "url": "https://bd.jx.cn/?url="
 },
 {
-    "name": "盘古",
-    "type": 0,
-    "url": "https://www.playm3u8.cn/jiexi.php?url="
-},
-{
     "name": "夜幕",
     "type": 0,
     "url": "https://yemu.xyz/?url="
 },
 {
-    "name":"云播",
-    "type":0,
-    "url":"https://jx.aidouer.net/?url=",
-    "ext":{"referer":"https://jiejie.uk/"}
+    "name": "咸鱼",
+    "type": 0,
+    "url": "https://jx.xymp4.cc/?url="
+},
+{
+    "name": "盘古",
+    "type": 0,
+    "url": "https://www.playm3u8.cn/jiexi.php?url="
+},
+{
+    "name": "观潮",
+    "type": 1,
+    "url": "http://zxy-th1.jsszks.dpdns.org:8090/?url="
+},
+{
+    "name": "虾米",
+    "type": 1,
+    "url": "http://8.134.205.252:39466/ceshi/qianyi.php?key=rkd&url="
 },
 {
     "name": "腾讯",
     "type": 1,
     "url": "http://zq0143yimmi.xian.zxtongshuo.cn/qq.php?url="
-}, 
-{
-    "name": "虾米",
-    "type": 0,
-    "url": "https://jx.xmflv.com/?url="
-},
-{
-    "name": "咸鱼",
-    "type": 0,
-    "url": "https://jx.xymp4.cc/?url="
 }],
 	
 "flags":["youku","qq","QQ","iqiyi","qiyi","letv","sohu","pptv","PPTV","mgtv","wasu","bilibili","m1905","seven","m78","mtv","sjs","dbs","yds","HNB","JL4K"],
