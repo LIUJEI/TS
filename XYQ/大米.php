@@ -5,7 +5,7 @@
   "encoding": "utf-8",
   "adultFilter": true,
   "exclude": {
-    "cate": [
+  "cate": [
       "伦理",
       "倫理",
       "福利",
