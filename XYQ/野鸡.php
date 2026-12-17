@@ -1,5 +1,5 @@
 {
-        "请求头": "User-Agent$MOBILE_UA",
+"请求头": "User-Agent$MOBILE_UA",
         "主页url": "https://wap.yejiav2.cc/yj/",
         "数组": "vod-img&&/div></div>",
         "标题": "🐔+vod-txt*\">&&</a",
