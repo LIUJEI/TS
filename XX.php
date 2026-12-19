@@ -1,6 +1,6 @@
 {
   "warningText":"💕永久完全免费，切勿付费购买💕",  
-  "spider": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/JAR/MX.jar;md5;838FBE72364335C3380C810C4BEEF2C7",
+  "spider": "https://gitee.com/lyun_1_0/TS/raw/main/JAR/MX.jar;md5; 80AA7E5FBD8EF6AAC4227D942069DEFA",
   "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
   "sites": [
@@ -8,7 +8,7 @@
   "key": "🈲",
   "name": "📛TH┃少儿不宜",
   "type": 3,
-  "api": "https://testingcf.jsdelivr.net/gh/LIUJEI/TS@main/XYQ/色播.js",
+  "api": "",
   "searchable": 1,
   "changeable": 0
 },
