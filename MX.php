@@ -859,13 +859,6 @@
 	
 "lives": [
 {
-    "name": "📺魔盒💓咪咕",
-	"type": 0,
-	"url": "https://gh-proxy.com/https://raw.githubusercontent.com/LIUJEI/TB/master/drpy/mgzb.txt",
-	"epg":"http://epg.52sw.top:668/?ch={name}&date={date}",
-    "logo":"https://gongdian.top/tv/taibiao/{name}.png"
-},
-{
     "name": "📺魔盒💓直播",
     "type":0,
     "url":"https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/lib/yyzb.php",
