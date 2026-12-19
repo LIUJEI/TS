@@ -8,7 +8,7 @@
   "key": "🈲",
   "name": "📛TH┃少儿不宜",
   "type": 3,
-  "api": "https://testingcf.jsdelivr.net/gh/LIUJEI/TS@main/XYQ/色播.php",
+  "api": "https://testingcf.jsdelivr.net/gh/LIUJEI/TS@main/XYQ/色播.js",
   "searchable": 1,
   "changeable": 0
 },
