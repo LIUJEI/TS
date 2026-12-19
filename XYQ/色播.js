@@ -86,7 +86,6 @@ async function play(flag, id, flags) {
         url: playUrl,
     });
 }
-
 export function __jsEvalReturn() {
     return {
         init: init,
