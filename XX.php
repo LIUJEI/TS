@@ -20,10 +20,10 @@
   "order_num": 5
 },
 {
-  "key": "九合一版",
-  "name": "瑟瑟🥥聚合",
+  "key": "六合一版",
+  "name": "聚合🥥直播",
   "type": 3,
-  "api": "https://cnb.cool/my-liuyun/TVbox/-/git/raw/main/PY/%E4%B9%9D%E5%90%88.py",
+  "api": "https://gh-proxy.com/https://raw.githubusercontent.com/LIUJEI/TB/master/drpy/cmzb.js",
   "order_num": 5
 },
 {
@@ -587,6 +587,13 @@
 	"url": "https://gitee.com/t-v/tt/raw/t/t/k.png",
 	"epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
   "logo": "https://www.cttv.vip/ys/images/{name}.png"
+},
+{
+    "name": "📺魔盒💓咪咕",
+	"type": 0,
+	"url": "https://gh-proxy.com/https://raw.githubusercontent.com/LIUJEI/TB/master/drpy/mgzb.txt",
+	"epg":"http://epg.52sw.top:668/?ch={name}&date={date}",
+    "logo":"https://gongdian.top/tv/taibiao/{name}.png"
 },
 {
   "name": "🥩高清•无码",
